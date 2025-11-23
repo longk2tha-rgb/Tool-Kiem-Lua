@@ -1,0 +1,8 @@
+{
+  "name": "ToolKiemLuaVip2025",
+  "description": "Công cụ trích xuất thông tin văn bản tự động, quản lý tín dụng và tích hợp AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
